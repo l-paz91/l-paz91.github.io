@@ -104,6 +104,21 @@ marquee {
     margin: 10px 0;
 }
 
+/* screenshots, 3 in a row (2 on phones) */
+.shots {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.shots img {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    border: 3px outset #CC9900;
+}
+
 .warn {
     background-color: #FFFF99;
     border: 3px double #CC0000;
@@ -145,4 +160,5 @@ marquee {
     h1 { font-size: 34px; }
     table.main { width: 96%; }
     table.main td { padding: 10px 12px; }
+    .shots { grid-template-columns: repeat(2, 1fr); }
 }
